@@ -1,9 +1,9 @@
-Package: me.marioparaschiv.lastfm4ytm
-Name: Last.fm for YouTube Music
-Version: 0.0.1
-Architecture: iphoneos-arm
-Description: Last.fm integration for YouTube Music
-Maintainer: eternal
-Author: eternal
+Package: com.starkayc.ytmlastfm
+Name: YTMusic Last.fm
+Version: 1.0.6
+Architecture: iphoneos-arm64
+Description: Last.fm scrobbler and Now Playing integration for YouTube Music
+Maintainer: StarKayC
+Author: StarKayC
 Section: Tweaks
 Depends: mobilesubstrate (>= 0.9.5000)
